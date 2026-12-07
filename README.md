@@ -1,23 +1,93 @@
-# Droptype β
+<p align="center">
+  <img src="docs/media/droptype-wordmark.svg" alt="Droptype β — нативный менеджер и установщик шрифтов для macOS" width="100%" />
+</p>
 
-> Нативный менеджер и установщик шрифтов для **macOS 26 (Tahoe)** с мгновенным перетаскиванием, организацией библиотеки и живой синхронизацией с **Adobe Photoshop** и **Adobe Illustrator**.
+<h3 align="center">Нативный менеджер и установщик шрифтов для macOS 26 (Tahoe)</h3>
 
-[![macOS 26+](https://img.shields.io/badge/macOS-26%2B%20Tahoe-111111?style=flat-square)](https://github.com/rameoky/droptype-releases/releases)
-[![Universal](https://img.shields.io/badge/Arch-Apple%20Silicon%20%26%20Intel-5B42F3?style=flat-square)](https://github.com/rameoky/droptype-releases/releases)
-[![Closed Beta](https://img.shields.io/badge/Status-Closed%20Beta%20(%CE%B2)-1EC97E?style=flat-square)](https://t.me/droptypebetabot)
-[![License](https://img.shields.io/badge/License-Proprietary-444444?style=flat-square)](LICENSE)
+<p align="center">
+  Мгновенное перетаскивание шрифтов и архивов, организация библиотеки тегами и группами, умные фильтры по кириллице и Variable Fonts, Студия шрифта и живая синхронизация с <strong>Adobe Photoshop</strong> и <strong>Adobe Illustrator</strong>.
+</p>
 
-[Скачать последний `.dmg`](https://droptype-beta-backend.droptype.workers.dev/download/latest) · [Запросить доступ в Telegram](https://t.me/droptypebetabot) · [История изменений](CHANGELOG.md) · [English version](#english)
+<p align="center">
+  <a href="https://droptype-beta-backend.droptype.workers.dev/download/latest">
+    <img src="https://img.shields.io/badge/Скачать-.dmg%20(latest)-445cff?style=for-the-badge&logo=apple&logoColor=white" alt="Скачать последний .dmg" />
+  </a>
+  <a href="https://t.me/droptypebetabot">
+    <img src="https://img.shields.io/badge/Closed%20Beta-%40droptypebetabot-1EC97E?style=for-the-badge&logo=telegram&logoColor=white" alt="Запросить доступ в Telegram" />
+  </a>
+  <a href="https://github.com/rameoky/droptype-releases/releases">
+    <img src="https://img.shields.io/badge/macOS-26%2B%20Tahoe-111111?style=for-the-badge" alt="macOS 26+ Tahoe" />
+  </a>
+  <a href="https://github.com/rameoky/droptype-releases/releases">
+    <img src="https://img.shields.io/badge/Arch-Apple%20Silicon%20%26%20Intel-5277ff?style=for-the-badge" alt="Universal Apple Silicon & Intel" />
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-Proprietary-444444?style=for-the-badge" alt="Proprietary License" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://droptype-beta-backend.droptype.workers.dev/download/latest">Скачать последний <code>.dmg</code></a> ·
+  <a href="https://t.me/droptypebetabot">Запросить доступ в Telegram</a> ·
+  <a href="CHANGELOG.md">История изменений</a> ·
+  <a href="#english">English version</a>
+</p>
 
 ---
 
-## Возможности
+<p align="center">
+  <img src="docs/media/droptype-hero-stack.svg" alt="Droptype — интерфейс, синхронизация с Adobe Ps & Ai, drag-and-drop и бренд" width="440" />
+</p>
 
-- **Быстрая установка:** перетаскивание ZIP-архивов, папок и шрифтов прямо в окно или на значок в строке меню. Автоматический приоритет `OTF > TTF` и гибкая политика для Variable Fonts.
-- **Умная отмена (Undo):** полная отмена последней установки из Истории с возвратом исходных архивов из Корзины.
-- **Библиотека шрифтов:** группы, цветные теги, учёт лицензий, системные шрифты macOS, многоначертательные коллекции `.ttc`/`.otc`, Умный поиск (`⌘F`), радиальное меню и Студия шрифта.
-- **Плагины Adobe (в комплекте):** автопоиск установленных версий и установка в 1 клик для **Photoshop (UXP)** и **Illustrator (CEP 10–12)** — синхронизация папок, тегов, Избранного, `@2x` превью и быстрое применение шрифта.
-- **Автообновление:** встроенные обновления с проверкой `SHA-256` и экраном «Что нового».
+---
+
+## Быстрая установка перетаскиванием
+
+Перетаскивайте отдельные шрифты (`.otf`, `.ttf`, `.ttc`, `.otc`), папки и вложенные архивы (`.zip`, `.tar.gz`, `.7z`, `.rar`) прямо в окно **Droptype** или на значок в строке меню — даже при закрытом окне. Автоматический приоритет `OTF > TTF`, гибкая политика для Variable Fonts, проверка дубликатов и умная отмена (**Undo**) с возвратом исходных архивов из Корзины.
+
+<p align="center">
+  <img src="docs/media/droptype-drag-drop.svg" alt="Перетаскивание шрифтов и папок в Droptype" width="540" />
+</p>
+
+---
+
+## Живая синхронизация с Adobe Photoshop и Illustrator
+
+Плагины для **Adobe Photoshop (UXP)** и **Adobe Illustrator (CEP 10–12)** идут в комплекте и устанавливаются в 1 клик с автопоиском установленных версий. Листайте библиотеку, фильтруйте по кириллице, Избранному, группам и тегам, смотрите `@2x` превью и применяйте шрифты на выделенный текстовый слой прямо на холсте.
+
+<p align="center">
+  <img src="docs/media/droptype-adobe-sync.svg" alt="Живая синхронизация с Adobe Photoshop и Illustrator" width="100%" />
+</p>
+
+---
+
+## Теги и группы для вашего шрифтового архива
+
+Держите сотни семейств в порядке с помощью цветных **тегов**, пользовательских **групп**, учёта лицензий, импорта коллекций Adobe Fonts (`.cclibs`), пакетных действий и мгновенного экспорта выбранных шрифтов в `.zip` для передачи команде или в типографию.
+
+<p align="center">
+  <img src="docs/media/droptype-tags-groups.svg" alt="Организация шрифтового архива тегами и группами" width="100%" />
+</p>
+
+---
+
+## Умная библиотека и мгновенные фильтры
+
+Ищите по названиям, авторам, тегам, группам и форматам через **Умный поиск (`⌘F`)**. Фильтруйте всю библиотеку в один клик по **кириллице**, **Variable (`VF`)**, системным шрифтам macOS или лицензии — превью-карточки обновляются мгновенно.
+
+<p align="center">
+  <img src="docs/media/droptype-smart-library.svg" alt="Умная библиотека с фильтрами по кириллице, VF и поиском ⌘F" width="100%" />
+</p>
+
+---
+
+## Студия шрифта и просмотр начертаний
+
+Изучайте каждое семейство в **Студии шрифта**: живые ползунки размера, трекинга и интерлиньяжа, мгновенное переключение регистра **`Aa / AA / aa`**, полная таблица всех глифов, шкала **Waterfall** и экспорт шрифтовых карточек.
+
+<p align="center">
+  <img src="docs/media/droptype-type-tester.svg" alt="Студия шрифта Droptype — тестер текста и Waterfall" width="100%" />
+</p>
 
 ---
 
@@ -36,7 +106,13 @@
      *(Либо разрешите запуск в Системные настройки → Конфиденциальность и безопасность → «Всё равно открыть».)*
    - Введите выданный ботом ключ или нажмите кнопку **«Активировать в Droptype»** в Telegram.
 
-> Все последующие бета-обновления устанавливаются внутри приложения автоматически — без повторных предупреждений macOS.
+> Все последующие бета-обновления устанавливаются внутри приложения автоматически с проверкой `SHA-256` — без повторных предупреждений macOS.
+
+<p align="center">
+  <a href="https://t.me/droptypebetabot">
+    <img src="docs/media/droptype-closed-beta.svg" alt="Droptype Closed Beta — @droptypebetabot 2026" width="100%" />
+  </a>
+</p>
 
 ---
 
@@ -62,7 +138,7 @@
 
 ## English
 
-**Droptype β** is a native font manager & installer for **macOS 26 (Tahoe)** featuring drag-and-drop archive installation, smart library organization, and live **Adobe Photoshop (UXP)** & **Illustrator (CEP)** sync.
+**Droptype β** is a native font manager & installer for **macOS 26 (Tahoe)** featuring drag-and-drop archive installation, smart library organization (tags, groups, Cyrillic & Variable filters, `⌘F` Spotlight search), **Font Studio** specimen tester, and live **Adobe Photoshop (UXP)** & **Illustrator (CEP)** sync.
 
 ### Quick Start
 1. Request a personal closed-beta key via **[@droptypebetabot](https://t.me/droptypebetabot)** *(no phone number required)*.
@@ -71,7 +147,7 @@
    ```bash
    xattr -dr com.apple.quarantine /Applications/Droptype.app && open /Applications/Droptype.app
    ```
-   All future beta updates install natively inside Droptype with zero Gatekeeper warnings.
+   All future beta updates install natively inside Droptype with `SHA-256` verification and zero Gatekeeper warnings.
 
 ---
 
