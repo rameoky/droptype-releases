@@ -110,6 +110,15 @@ xattr -dr com.apple.quarantine /Applications/Droptype.app && open /Applications/
 
 ---
 
+## Articles & Devlogs
+
+- [Why we built a native macOS 26 font manager without Electron (VC.ru, RU)](https://vc.ru/design/3307479-pochemu-my-napisali-nativnyi-menedzher-shriftov-dlya-macos-26-bez-electron-istoriya-sozdaniya-droptype)
+- [How I built Droptype in Swift 6 with Adobe Photoshop & Illustrator plugins (Teletype, RU)](https://teletype.in/@rameoky/tkPC2elXXcv)
+- [Building Droptype: A Native macOS 26 Font Manager in Swift 6 (Dev.to, EN)](https://dev.to/rameoky/building-droptype-a-native-macos-26-font-manager-in-swift-6-with-photoshop-illustrator-bridges-1ep8)
+- [Droptype Overview & FAQ (Telegraph, EN)](https://telegra.ph/Droptype-Native-macOS-26-Font-Manager-with-Live-Photoshop--Illustrator-Sync-12-08) · [Обзор на русском (Telegraph, RU)](https://telegra.ph/Droptype--nativnyj-menedzher-shriftov-dlya-macOS-26-s-plaginami-dlya-Photoshop-i-Illustrator-12-08)
+
+---
+
 <p align="center">
   <sub>Made by <a href="https://t.me/rameoky">@rameoky</a> · <a href="https://t.me/droptypebetabot">@droptypebetabot</a></sub>
 </p>
